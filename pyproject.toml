@@ -1,0 +1,15 @@
+[project]
+name = "paper2skill"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = [
+    "anthropic>=0.40.0",
+    "PyMuPDF>=1.24.0",
+]
+
+[project.scripts]
+p2s = "p2s:main"
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
